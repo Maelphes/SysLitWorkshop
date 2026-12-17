@@ -1,7 +1,9 @@
 project:
   type: book
   output-dir: docs
-  
+  resources:
+    - fonts/LICENSE-ubuntu.txt   # publish the licence with the fonts
+    
 book:
   title: "Workshop"
   subtitle: "Grundlagen der systematischen Literaturrecherche"
@@ -34,7 +36,7 @@ book:
 
 format:
   html:
-    theme: united
+    theme: [united, fonts.scss]  # was: theme: united
     link-external-newwindow: true
     linkcolor: "#5080AA"
     highlight-style: github

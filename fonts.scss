@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+
+// Stop the "united" theme from importing Ubuntu from Google Fonts.
+$web-font-path: false;
+
+/*-- scss:rules --*/
+
+@font-face {
+  font-family: "Ubuntu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/ubuntu-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/ubuntu-latin-700-normal.woff2") format("woff2");
+}
